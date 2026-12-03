@@ -287,12 +287,12 @@ Potential future improvements include:
 - Do not expose private database files or API credentials in public repositories.
 - Validate user inputs before database operations.
 
-## Contributors
+## Contributor
 
-Developed as a hackathon project.
+Divija Sri Naidu M Developed as Homingo  hackathon project.
 
-**Project:** MyChief AI  
-**Category:** AI Agents / Productivity  
+**Project:** MyChief AI
+**Category:** AI Agents 
 **Technologies:** Python, Streamlit, Gemini API, SQLite
 
 ---
